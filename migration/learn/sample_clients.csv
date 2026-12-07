@@ -1,0 +1,7 @@
+Legacy_Id,Name,Email,City,Since
+C-001,  José Müller Ltd ,JOSE@MULLER.EXAMPLE ,London,05/12/2019
+C-002,Zoë Brontë & Co,zoe@bronte.example,Manchester,2020-03-15
+C-003,Øresund Trading,,Leeds,15 Mar 2021
+C-004,François Dupont,N/A,London,2022-07-01
+C-001,José Muller Limited,jose@muller.example,London,05/12/2019
+C-005,Björk Consulting,bjork@example.com,NULL,not a date

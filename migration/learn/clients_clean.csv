@@ -1,0 +1,7 @@
+Legacy_Id__c,Name,Email,City,Client_Since,Load_Batch__c
+C-001,José Müller Ltd,jose@muller.example,London,2019-12-05,LESSON5
+C-002,Zoë Brontë & Co,zoe@bronte.example,Manchester,2020-03-15,LESSON5
+C-003,Øresund Trading,,Leeds,2021-03-15,LESSON5
+C-004,François Dupont,,London,2022-07-01,LESSON5
+C-001,José Muller Limited,jose@muller.example,London,2019-12-05,LESSON5
+C-005,Björk Consulting,bjork@example.com,,,LESSON5

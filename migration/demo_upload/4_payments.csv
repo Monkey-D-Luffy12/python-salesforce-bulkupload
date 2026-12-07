@@ -1,0 +1,5 @@
+Legacy_Id__c,Amount__c,Payment_Date__c,Payment_Method__c,Matter__r.Legacy_Id__c
+DU-PAY-001,1250.50,2026-11-10,Bank Transfer,DU-M-001
+DU-PAY-002,300.00,2026-11-20,Card,DU-M-001
+DU-PAY-003,875.25,2026-10-20,Cheque,DU-M-002
+DU-PAY-004,99.99,2026-12-01,Cash,DU-M-999

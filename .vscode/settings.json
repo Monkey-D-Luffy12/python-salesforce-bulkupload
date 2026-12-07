@@ -1,0 +1,15 @@
+{
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/.sf": true,
+    "**/.sfdx": true
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}/migration/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.REPL.sendToNativeREPL": true,
+  "terminal.integrated.env.windows": {
+    "PYTHONPATH": "${workspaceFolder}/migration",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

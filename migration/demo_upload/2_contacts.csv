@@ -1,0 +1,5 @@
+Legacy_Id__c,FirstName,LastName,Email,Account.Legacy_Id__c
+DU-P-001,José,Müller,jose@muller.example,DU-C-001
+DU-P-002,Zoë,Brontë,zoe@bronte.example,DU-C-002
+DU-P-003,Lars,Øberg,,DU-C-003
+DU-P-004,Amélie,Laurent,amelie@example.com,DU-C-002

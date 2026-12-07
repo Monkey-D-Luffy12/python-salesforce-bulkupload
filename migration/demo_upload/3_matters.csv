@@ -1,0 +1,4 @@
+Legacy_Id__c,Name,Status__c,Open_Date__c,Practice_Area__c,Account__r.Legacy_Id__c
+DU-M-001,Müller v Smith – contract dispute,Open,2026-11-02,Commercial,DU-C-001
+DU-M-002,Brontë estate probate,On Hold,2026-10-15,Private Client,DU-C-002
+DU-M-003,Øresund lease renewal,Pending,2026-09-30,Property,DU-C-003
